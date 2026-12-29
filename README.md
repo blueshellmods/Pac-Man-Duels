@@ -1,5 +1,6 @@
 <p align="center">
   <img src="assets/images/logo_duels.png" alt="Pac-Man Duels Logo" width="420" />
+  
   <br />
   <a href="https://discord.gg/YMqTZ3tz63">
     <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
