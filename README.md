@@ -1,13 +1,26 @@
-# Pac-Man Vs.
-
-A fan-made, unofficial Wii U rewrite of Pac-Man VS.
+<p align="center">
+  <img src="assets/logo.png" alt="Pac-Man Duels Logo" width="420" />
+</p>
+<p align="center">
+  <img src="assets/logo.png" alt="Pac-Man Duels Logo" width="420" />
+  <br />
+  <a href="https://discord.gg/YMqTZ3tz63">
+    <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://www.youtube.com/@blueshellmods">
+    <img src="https://img.shields.io/badge/YouTube-%40blueshellmods-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.tiktok.com/@blueshellmods">
+    <img src="https://img.shields.io/badge/TikTok-%40blueshellmods-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+</p>
+# Pac-Man Duels
+A fan-made, unofficial Pac-Man game made specifically for the Wii U based off of Pac-Man Vs.
 
 ## About
-
 Brings the multiplayer experience of Pac-Man VS to the Wii U while also adding new features like cosmetics, custom maps, and an ONLINE mode.
 
 ## Features
-
 - Multiplayer Pac-Man Vs. gameplay similar to the original on the GameCube.
 - Custom maps and stages.
 - Customizable player cosmetics like hats and complete skins based on other Namco games.
